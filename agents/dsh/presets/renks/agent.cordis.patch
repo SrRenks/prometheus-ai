@@ -32,7 +32,7 @@
  - id: time-context
    name: '@deepseek-ai/dsh-time-context'
  - id: tool-bash
-@@ -32,8 +49,18 @@
+@@ -29,8 +46,18 @@
    config:
      customSkillDirs:
        - !!js process.getBuiltinModule('node:path').join(process.getBuiltinModule('node:path').dirname(process.getBuiltinModule('node:module').createRequire(baseUrl).resolve('@deepseek-ai/dsh-agent-preset/package.json')), 'skills')
@@ -53,7 +53,7 @@
  - id: command-goal
    name: '@deepseek-ai/dsh-command-goal'
  - id: tool-goal
-@@ -44,6 +71,12 @@
+@@ -41,6 +68,12 @@
    isolate:
      planMode: true
    config:
@@ -66,7 +66,7 @@
      - id: plan-mode
        name: '@deepseek-ai/dsh-plan-mode'
        config:
-@@ -105,6 +138,9 @@
+@@ -102,6 +135,9 @@
    name: '@deepseek-ai/dsh-tool-todo'
    config:
      allowParallelInProgress: true
